@@ -57,10 +57,3 @@ Amante de la tecnología, apasionado por la programación, siempre motivado a ap
     <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=HERRER4-1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes más usados" />
   </a>
 </div>
-
-<!-- Trofeos (Opcional, si el servicio sigue activo) -->
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=HERRER4-1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" alt="Trofeos" />
-  </a>
-</div>
