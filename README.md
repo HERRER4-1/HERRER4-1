@@ -57,3 +57,10 @@ Amante de la tecnología, apasionado por la programación, siempre motivado a ap
     <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=HERRER4-1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes más usados" />
   </a>
 </div>
+
+### Distribución de Contribución
+<div align="center">
+  <a href="https://github.com/Ashish-2503/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=HERRER4-1&theme=react-dark&hide_border=true&area=true&type=scatter" alt="Gráfico de Distribución de Contribución (Cruz Verde)" />
+  </a>
+</div>
