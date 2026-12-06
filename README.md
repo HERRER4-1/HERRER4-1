@@ -1,6 +1,6 @@
 <!-- Banner de presentación -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=200&section=header&text=HERRER4-1&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=white" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=200&section=header&text=Fabian Escalante1&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=white" alt="Banner" />
 </p>
 
 <!-- Texto animado -->
