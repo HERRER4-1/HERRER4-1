@@ -12,7 +12,7 @@
 
 ## ⚡ Sobre mí
 
-Amante de la tecnología, apasionado por la programación, siempre motivado a aprender y ser mejor cada día. Especializado en el desarrollo de aplicaciones móviles y sistemas de gestión [fullstack].
+Amante de la tecnología, apasionado por la programación y la ingeniería, siempre motivado a aprender y ser mejor cada día. Especializado en el desarrollo de aplicaciones móviles y sistemas de gestión [fullstack].
 
 - 👨🏻‍💻 **Ingeniero en Informática**.
 - 📱 Enfocado en **React Native** y **Laravel**.
